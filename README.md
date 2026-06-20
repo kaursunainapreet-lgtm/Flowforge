@@ -96,6 +96,8 @@ streamlit run app.py
 ```
 
 Get a free Groq API key at [console.groq.com](https://console.groq.com)
+> ⚠️ Hosted on Groq's free tier — if you hit a rate limit error,
+> wait 60 seconds and try the Standard pipeline instead of Full.
 
 ---
 
