@@ -1,0 +1,6 @@
+streamlit
+streamlit-mic-recorder
+langchain-groq
+langchain-core
+langgraph
+python-dotenv
